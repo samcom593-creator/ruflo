@@ -1,0 +1,46 @@
+name: affiliate-printer-smoke
+
+# Smoke test for the ruflo-affiliate-printer plugin:
+# - Installs the engine
+# - Builds TypeScript
+# - Runs niche-scan, product-rank, daily-loop against sample data
+# - Asserts drafts and a report were written
+
+on:
+  push:
+    branches:
+      - main
+      - 'claude/automated-money-bot-*'
+    paths:
+      - 'plugins/ruflo-affiliate-printer/**'
+      - '.github/workflows/affiliate-printer-smoke.yml'
+  pull_request:
+    paths:
+      - 'plugins/ruflo-affiliate-printer/**'
+      - '.github/workflows/affiliate-printer-smoke.yml'
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run smoke
+        run: bash plugins/ruflo-affiliate-printer/scripts/smoke.sh
+
+      - name: Upload drafts/report on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: smoke-output
+          path: |
+            plugins/ruflo-affiliate-printer/drafts/**
+            plugins/ruflo-affiliate-printer/reports/**
+          if-no-files-found: ignore

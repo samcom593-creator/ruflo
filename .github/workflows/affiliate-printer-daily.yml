@@ -1,0 +1,98 @@
+name: affiliate-printer-daily
+
+# Daily run of the affiliate printer pipeline.
+# - Picks the active niche, ranks today's products, generates scripts,
+#   packages for TikTok / YouTube Shorts / Instagram Reels.
+# - Writes drafts/YYYY-MM-DD/ + reports/YYYY-MM-DD.md.
+# - Opens a PR for the user to review and approve.
+#
+# Manual run anytime: workflow_dispatch.
+# Defaults: 13:00 UTC daily, hits the user's working branch only.
+
+on:
+  schedule:
+    - cron: '0 13 * * *'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Override date (YYYY-MM-DD)'
+        required: false
+        type: string
+      use_llm:
+        description: 'Use Claude API for richer script gen (requires ANTHROPIC_API_KEY secret)'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  daily-loop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    if: github.repository == 'samcom593-creator/ruflo'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/automated-money-bot-hbrs8
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install engine deps
+        working-directory: plugins/ruflo-affiliate-printer/engine
+        run: npm install
+
+      - name: Build engine
+        working-directory: plugins/ruflo-affiliate-printer/engine
+        run: npm run build
+
+      - name: Resolve run date
+        id: date
+        run: |
+          if [ -n "${{ inputs.date }}" ]; then
+            echo "value=${{ inputs.date }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "value=$(date -u +%F)" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run daily loop
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          ARGS="--date ${{ steps.date.outputs.value }}"
+          if [ "${{ inputs.use_llm }}" = "true" ] && [ -n "$ANTHROPIC_API_KEY" ]; then
+            ARGS="$ARGS --llm"
+          fi
+          node plugins/ruflo-affiliate-printer/engine/dist/cli.js daily-loop $ARGS
+
+      - name: Commit and open PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          DATE="${{ steps.date.outputs.value }}"
+          BRANCH="printer/drafts/${DATE}"
+          git config user.name "ruflo-affiliate-printer-bot"
+          git config user.email "ruflo-affiliate-printer-bot@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add plugins/ruflo-affiliate-printer/drafts plugins/ruflo-affiliate-printer/reports plugins/ruflo-affiliate-printer/engine/data/abtest-state.json 2>/dev/null || true
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "printer: daily drafts for ${DATE}"
+          git push -u origin "$BRANCH" --force
+          gh pr view "$BRANCH" >/dev/null 2>&1 || \
+            gh pr create \
+              --base claude/automated-money-bot-hbrs8 \
+              --head "$BRANCH" \
+              --draft \
+              --title "printer: daily drafts ${DATE}" \
+              --body "Auto-generated drafts and report for ${DATE}.
+
+Review \`plugins/ruflo-affiliate-printer/reports/${DATE}.md\` and approve the drafts you want to film/post."

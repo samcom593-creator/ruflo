@@ -1,0 +1,408 @@
+{
+  "_meta": {
+    "purpose": "Proven faceless short-form hook patterns. Each formula takes a product context and returns a 1-2 sentence opener (0-3s of video).",
+    "updated": "2026-05-17"
+  },
+  "formulas": [
+    {
+      "id": "pov-finally",
+      "name": "POV Finally",
+      "template": "POV: you finally {desired_outcome} thanks to this {product_noun}.",
+      "vibe": "satisfying",
+      "best_for": [
+        "home-gadgets",
+        "office-stationery",
+        "tech-accessories"
+      ]
+    },
+    {
+      "id": "things-i-wish",
+      "name": "Things I Wish I Knew",
+      "template": "Things I wish I knew before buying my first {product_noun}.",
+      "vibe": "informative",
+      "best_for": [
+        "tech-accessories",
+        "fitness-gear",
+        "home-gadgets"
+      ]
+    },
+    {
+      "id": "stop-scrolling",
+      "name": "Stop Scrolling",
+      "template": "Stop scrolling if you {pain_point}.",
+      "vibe": "punchy",
+      "best_for": [
+        "all"
+      ]
+    },
+    {
+      "id": "why-no-one",
+      "name": "Why Is No One",
+      "template": "Why is no one talking about this {product_noun}?",
+      "vibe": "curious",
+      "best_for": [
+        "home-gadgets",
+        "tech-accessories",
+        "auto-accessories"
+      ]
+    },
+    {
+      "id": "tried-30-days",
+      "name": "Tried For 30 Days",
+      "template": "I used this {product_noun} for 30 days. Here's what happened.",
+      "vibe": "review",
+      "best_for": [
+        "beauty",
+        "fitness-gear",
+        "tech-accessories"
+      ]
+    },
+    {
+      "id": "tell-me",
+      "name": "Tell Me Without",
+      "template": "Tell me you {trait} without telling me you {trait}. I'll go first: I own this {product_noun}.",
+      "vibe": "playful",
+      "best_for": [
+        "pet-supplies",
+        "office-stationery",
+        "auto-accessories"
+      ]
+    },
+    {
+      "id": "tiktok-made-me",
+      "name": "TikTok Made Me Buy It",
+      "template": "TikTok made me buy this {product_noun} and now I'm telling you why you need it too.",
+      "vibe": "social-proof",
+      "best_for": [
+        "all"
+      ]
+    },
+    {
+      "id": "three-reasons",
+      "name": "Three Reasons",
+      "template": "Three reasons this {product_noun} is taking over my {context_room}.",
+      "vibe": "listicle",
+      "best_for": [
+        "home-gadgets",
+        "office-stationery",
+        "tech-accessories"
+      ]
+    },
+    {
+      "id": "before-after",
+      "name": "Before / After",
+      "template": "Before this {product_noun}: {pain_point}. After: watch this.",
+      "vibe": "transformation",
+      "best_for": [
+        "home-gadgets",
+        "auto-accessories",
+        "beauty"
+      ]
+    },
+    {
+      "id": "wait-for-it",
+      "name": "Wait For It",
+      "template": "I didn't expect this {product_noun} to do that. Wait for it.",
+      "vibe": "suspense",
+      "best_for": [
+        "home-gadgets",
+        "tech-accessories",
+        "pet-supplies"
+      ]
+    },
+    {
+      "id": "if-you-have",
+      "name": "If You Have",
+      "template": "If you have {pain_point}, you need this {product_noun} immediately.",
+      "vibe": "direct",
+      "best_for": [
+        "all"
+      ]
+    },
+    {
+      "id": "thing-everyone-needs",
+      "name": "Thing Everyone Needs",
+      "template": "This is the {product_noun} every {persona} needs but no one talks about.",
+      "vibe": "authority",
+      "best_for": [
+        "office-stationery",
+        "fitness-gear",
+        "auto-accessories"
+      ]
+    },
+    {
+      "id": "ranking",
+      "name": "Ranking",
+      "template": "Ranking the {n} best {category_noun} picks so you don't waste your money.",
+      "vibe": "service",
+      "best_for": [
+        "all"
+      ]
+    },
+    {
+      "id": "five-second",
+      "name": "Five Second Rule",
+      "template": "If I can't show you why this {product_noun} is worth it in 5 seconds, I'll refund you.",
+      "vibe": "challenge",
+      "best_for": [
+        "home-gadgets",
+        "tech-accessories"
+      ]
+    },
+    {
+      "id": "amazon-vs",
+      "name": "Cheap Alternative",
+      "template": "Stop paying {high_price} for a {product_noun}. This one is {actual_price}.",
+      "vibe": "value",
+      "best_for": [
+        "tech-accessories",
+        "beauty",
+        "home-gadgets"
+      ]
+    },
+    {
+      "id": "asked-and-answered",
+      "name": "Asked And Answered",
+      "template": "You asked for a {product_noun} under ${price}. I found it.",
+      "vibe": "response",
+      "best_for": [
+        "all"
+      ]
+    },
+    {
+      "id": "secret",
+      "name": "Secret",
+      "template": "Nobody told me about this {product_noun}. I'm telling you.",
+      "vibe": "intimate",
+      "best_for": [
+        "home-gadgets",
+        "beauty",
+        "office-stationery"
+      ]
+    },
+    {
+      "id": "rant",
+      "name": "Mini Rant",
+      "template": "I'm tired of pretending {industry_lie}. This {product_noun} is the proof.",
+      "vibe": "edgy",
+      "best_for": [
+        "tech-accessories",
+        "fitness-gear"
+      ]
+    },
+    {
+      "id": "demo-only",
+      "name": "Demo Only",
+      "template": "No talking. Just watch what this {product_noun} does.",
+      "vibe": "visual",
+      "best_for": [
+        "home-gadgets",
+        "tech-accessories",
+        "auto-accessories"
+      ]
+    },
+    {
+      "id": "regret",
+      "name": "Regret",
+      "template": "I should've bought this {product_noun} a year ago. Don't make my mistake.",
+      "vibe": "urgency",
+      "best_for": [
+        "all"
+      ]
+    },
+    {
+      "id": "you-need-it",
+      "name": "You Need It",
+      "template": "You don't think you need this {product_noun}. Then you'll use it once.",
+      "vibe": "psychology",
+      "best_for": [
+        "home-gadgets",
+        "office-stationery"
+      ]
+    },
+    {
+      "id": "five-things",
+      "name": "Five Things",
+      "template": "{n} things from TikTok Shop that are actually worth your money. Number {highlight_n} is this one.",
+      "vibe": "listicle",
+      "best_for": [
+        "all"
+      ]
+    },
+    {
+      "id": "viral-for-reason",
+      "name": "Viral For A Reason",
+      "template": "This {product_noun} is viral for a reason. Here's the reason.",
+      "vibe": "explainer",
+      "best_for": [
+        "all"
+      ]
+    },
+    {
+      "id": "first-thing",
+      "name": "First Thing",
+      "template": "First thing I buy when I move into a new {context_room}? This {product_noun}.",
+      "vibe": "personal",
+      "best_for": [
+        "home-gadgets",
+        "office-stationery",
+        "auto-accessories"
+      ]
+    },
+    {
+      "id": "asmr-demo",
+      "name": "ASMR Demo",
+      "template": "Watch this {product_noun} with sound on. Trust me.",
+      "vibe": "asmr",
+      "best_for": [
+        "home-gadgets",
+        "office-stationery"
+      ]
+    },
+    {
+      "id": "problem-solved",
+      "name": "Problem Solved",
+      "template": "Problem: {pain_point}. Solution: $\u00a0{price} on TikTok Shop.",
+      "vibe": "structured",
+      "best_for": [
+        "all"
+      ]
+    },
+    {
+      "id": "rate-out-of-ten",
+      "name": "Rate Out Of Ten",
+      "template": "Rate this {product_noun} out of 10. I'm giving it a {score}.",
+      "vibe": "interactive",
+      "best_for": [
+        "all"
+      ]
+    },
+    {
+      "id": "this-or-that",
+      "name": "This Or That",
+      "template": "{competitor} vs this {product_noun}. The winner shocked me.",
+      "vibe": "comparison",
+      "best_for": [
+        "tech-accessories",
+        "beauty",
+        "home-gadgets"
+      ]
+    },
+    {
+      "id": "honest-review",
+      "name": "Honest Review",
+      "template": "Brutally honest review of this {product_noun}. No sponsorship, I bought it.",
+      "vibe": "trust",
+      "best_for": [
+        "all"
+      ]
+    },
+    {
+      "id": "controversial",
+      "name": "Controversial Take",
+      "template": "Controversial: this {product_noun} is better than {expensive_alternative}.",
+      "vibe": "edgy",
+      "best_for": [
+        "tech-accessories",
+        "beauty"
+      ]
+    },
+    {
+      "id": "what-i-use",
+      "name": "What I Use",
+      "template": "This is what I use to {desired_outcome}. It costs $\u00a0{price}.",
+      "vibe": "transparent",
+      "best_for": [
+        "all"
+      ]
+    },
+    {
+      "id": "saved-me",
+      "name": "Saved Me",
+      "template": "This $\u00a0{price} {product_noun} saved me {time_or_money}.",
+      "vibe": "outcome",
+      "best_for": [
+        "home-gadgets",
+        "office-stationery",
+        "auto-accessories"
+      ]
+    },
+    {
+      "id": "stop-buying",
+      "name": "Stop Buying",
+      "template": "Stop buying {expensive_alternative}. Buy this $\u00a0{price} {product_noun} instead.",
+      "vibe": "anti-establishment",
+      "best_for": [
+        "beauty",
+        "tech-accessories"
+      ]
+    },
+    {
+      "id": "tutorial",
+      "name": "Tutorial",
+      "template": "How to {desired_outcome} in 30 seconds using this {product_noun}.",
+      "vibe": "educational",
+      "best_for": [
+        "home-gadgets",
+        "beauty",
+        "office-stationery"
+      ]
+    },
+    {
+      "id": "trend-jack",
+      "name": "Trend Jack",
+      "template": "Using the {trending_format} format to show you why this {product_noun} is everywhere right now.",
+      "vibe": "trendy",
+      "best_for": [
+        "all"
+      ]
+    },
+    {
+      "id": "i-was-wrong",
+      "name": "I Was Wrong",
+      "template": "I judged this {product_noun} too fast. I was wrong.",
+      "vibe": "honest",
+      "best_for": [
+        "all"
+      ]
+    },
+    {
+      "id": "everyone-asks",
+      "name": "Everyone Asks",
+      "template": "Everyone asks about this {product_noun} in my videos. Here's the link.",
+      "vibe": "callback",
+      "best_for": [
+        "all"
+      ]
+    },
+    {
+      "id": "gift-guide",
+      "name": "Gift Guide",
+      "template": "Best {category_noun} picks to gift this {season}. Under ${price}.",
+      "vibe": "seasonal",
+      "best_for": [
+        "all"
+      ]
+    },
+    {
+      "id": "the-reason",
+      "name": "The Reason",
+      "template": "The reason my {context_room} actually looks good? This {product_noun}.",
+      "vibe": "reveal",
+      "best_for": [
+        "home-gadgets",
+        "office-stationery",
+        "auto-accessories"
+      ]
+    },
+    {
+      "id": "did-not-believe",
+      "name": "Did Not Believe",
+      "template": "I did not believe this {product_noun} worked until I tried it.",
+      "vibe": "skeptic",
+      "best_for": [
+        "all"
+      ]
+    }
+  ]
+}
