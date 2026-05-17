@@ -1,0 +1,139 @@
+{
+  "_meta": {
+    "scoring": "Each niche scored 1-10. Composite = commission*0.20 + virality*0.20 + demo*0.20 + (10-competition)*0.15 + (10-regRisk)*0.10 + (10-contentDifficulty)*0.15",
+    "updated": "2026-05-17",
+    "source": "Aggregated TT Shop affiliate marketplace patterns + faceless content viability"
+  },
+  "niches": [
+    {
+      "id": "home-gadgets",
+      "label": "Home & Kitchen Gadgets",
+      "category_codes": ["home", "kitchen", "organization", "cleaning"],
+      "avgCommissionPct": 12,
+      "commissionScore": 7,
+      "viralityScore": 9,
+      "demoFriendliness": 10,
+      "competitionDensity": 6,
+      "regulatoryRisk": 1,
+      "contentDifficulty": 3,
+      "notes": "Cheap demos sell themselves. 'TikTok made me buy it' grew this category. Faceless-friendly: product close-ups + on-screen text."
+    },
+    {
+      "id": "beauty",
+      "label": "Beauty & Personal Care",
+      "category_codes": ["beauty", "skincare", "haircare", "makeup"],
+      "avgCommissionPct": 15,
+      "commissionScore": 9,
+      "viralityScore": 8,
+      "demoFriendliness": 7,
+      "competitionDensity": 9,
+      "regulatoryRisk": 4,
+      "contentDifficulty": 5,
+      "notes": "Highest commission, highest competition. Face-cam strongly preferred; faceless works for tools/devices/packaging unboxings."
+    },
+    {
+      "id": "tech-accessories",
+      "label": "Tech & Electronics Accessories",
+      "category_codes": ["electronics", "phone", "computer", "lighting", "audio"],
+      "avgCommissionPct": 8,
+      "commissionScore": 5,
+      "viralityScore": 8,
+      "demoFriendliness": 9,
+      "competitionDensity": 5,
+      "regulatoryRisk": 1,
+      "contentDifficulty": 3,
+      "notes": "Strong demo content, lower commission but high AOV. Faceless setups, RGB lighting, cable management. Evergreen."
+    },
+    {
+      "id": "fitness-gear",
+      "label": "Fitness & Recovery Gear",
+      "category_codes": ["sports", "fitness", "recovery", "outdoors"],
+      "avgCommissionPct": 12,
+      "commissionScore": 7,
+      "viralityScore": 7,
+      "demoFriendliness": 8,
+      "competitionDensity": 6,
+      "regulatoryRisk": 3,
+      "contentDifficulty": 5,
+      "notes": "Avoid health-claim language. Massage guns, resistance bands, posture correctors all do well faceless."
+    },
+    {
+      "id": "pet-supplies",
+      "label": "Pet Supplies",
+      "category_codes": ["pets", "dog", "cat"],
+      "avgCommissionPct": 10,
+      "commissionScore": 6,
+      "viralityScore": 9,
+      "demoFriendliness": 9,
+      "competitionDensity": 4,
+      "regulatoryRisk": 1,
+      "contentDifficulty": 4,
+      "notes": "Pets-doing-stuff content is naturally viral. Requires a pet on-screen (someone's pet — stock or yours)."
+    },
+    {
+      "id": "office-stationery",
+      "label": "Office & Stationery",
+      "category_codes": ["office", "stationery", "planners", "desk"],
+      "avgCommissionPct": 10,
+      "commissionScore": 6,
+      "viralityScore": 6,
+      "demoFriendliness": 9,
+      "competitionDensity": 4,
+      "regulatoryRisk": 1,
+      "contentDifficulty": 3,
+      "notes": "Aesthetic desk setups, planner stacks, study aesthetic. Faceless gold. Lower virality ceiling but consistent."
+    },
+    {
+      "id": "fashion-accessories",
+      "label": "Fashion Accessories",
+      "category_codes": ["fashion", "accessories", "jewelry", "bags"],
+      "avgCommissionPct": 18,
+      "commissionScore": 10,
+      "viralityScore": 7,
+      "demoFriendliness": 5,
+      "competitionDensity": 9,
+      "regulatoryRisk": 1,
+      "contentDifficulty": 7,
+      "notes": "Highest commissions but face/body-cam usually needed. Faceless works for jewelry close-ups, bag organizers."
+    },
+    {
+      "id": "auto-accessories",
+      "label": "Auto Accessories",
+      "category_codes": ["auto", "car", "motorcycle"],
+      "avgCommissionPct": 9,
+      "commissionScore": 5,
+      "viralityScore": 7,
+      "demoFriendliness": 9,
+      "competitionDensity": 4,
+      "regulatoryRisk": 1,
+      "contentDifficulty": 4,
+      "notes": "Phone mounts, ambient lights, organizers, detailing kits. Demo-heavy, faceless-friendly, underexploited."
+    },
+    {
+      "id": "baby-kids",
+      "label": "Baby & Kids",
+      "category_codes": ["baby", "kids", "toys"],
+      "avgCommissionPct": 10,
+      "commissionScore": 6,
+      "viralityScore": 7,
+      "demoFriendliness": 7,
+      "competitionDensity": 7,
+      "regulatoryRisk": 4,
+      "contentDifficulty": 7,
+      "notes": "Sensitive niche, trust signals matter. Skip unless you have a parenting angle."
+    },
+    {
+      "id": "supplements",
+      "label": "Health Supplements",
+      "category_codes": ["supplements", "vitamins", "wellness"],
+      "avgCommissionPct": 20,
+      "commissionScore": 10,
+      "viralityScore": 6,
+      "demoFriendliness": 5,
+      "competitionDensity": 8,
+      "regulatoryRisk": 9,
+      "contentDifficulty": 8,
+      "notes": "Highest commission AND highest regulatory risk. FTC + TT Shop ban most health claims. AVOID for v1."
+    }
+  ]
+}

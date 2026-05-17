@@ -1,0 +1,16 @@
+product_id,name,category,price_usd,commission_pct,sales_30d,est_views_30d,competitors_30d,affiliate_url
+sample-001,LED Strip Lights 32ft Music Sync RGB,tech-accessories,18.99,12,4820,2400000,1240,https://example.com/affiliate/sample-001
+sample-002,Mini Cordless Vacuum for Car & Desk,auto-accessories,24.50,15,3110,1800000,810,https://example.com/affiliate/sample-002
+sample-003,Heatless Curling Rod Silk Headband,beauty,12.99,18,9870,5100000,3450,https://example.com/affiliate/sample-003
+sample-004,Magnetic Cable Organizer (6-pack),office-stationery,9.99,20,5640,2900000,920,https://example.com/affiliate/sample-004
+sample-005,Posture Corrector Adjustable Brace,fitness-gear,16.49,14,2780,1450000,640,https://example.com/affiliate/sample-005
+sample-006,Self-Cleaning Slicker Brush for Pets,pet-supplies,11.49,16,3920,2100000,510,https://example.com/affiliate/sample-006
+sample-007,Foldable Over-Sink Dish Drying Rack,home-gadgets,22.99,13,7210,3800000,1610,https://example.com/affiliate/sample-007
+sample-008,Phone Mount Magnetic Dashboard 360°,auto-accessories,14.99,15,4530,2300000,880,https://example.com/affiliate/sample-008
+sample-009,Silicone Stretch Lids (12-pack),home-gadgets,8.99,17,6180,3100000,1190,https://example.com/affiliate/sample-009
+sample-010,Lash Serum Peptide Conditioning,beauty,19.99,22,5450,2700000,2890,https://example.com/affiliate/sample-010
+sample-011,Wireless Earbuds Active Noise Cancelling,tech-accessories,34.99,10,2940,1620000,1750,https://example.com/affiliate/sample-011
+sample-012,Acupressure Mat & Pillow Set,fitness-gear,29.99,16,3210,1700000,720,https://example.com/affiliate/sample-012
+sample-013,Cordless Lint Shaver Fabric Pill Remover,home-gadgets,13.49,15,8920,4500000,1380,https://example.com/affiliate/sample-013
+sample-014,Adjustable Laptop Stand Aluminum,office-stationery,21.99,12,4110,2050000,690,https://example.com/affiliate/sample-014
+sample-015,Slow-Feeder Dog Bowl Anti-Gulp,pet-supplies,12.99,18,4730,2400000,540,https://example.com/affiliate/sample-015

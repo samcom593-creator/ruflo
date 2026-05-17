@@ -1,0 +1,21 @@
+{
+  "name": "ruflo-affiliate-printer",
+  "description": "Faceless short-form affiliate content engine for TikTok Shop, YouTube Shorts, and Instagram Reels — niche scoring, product ranking, script generation, caption/hashtag packaging, daily draft queue, and performance tracking",
+  "version": "0.1.0",
+  "author": {
+    "name": "samcom593-creator",
+    "url": "https://github.com/samcom593-creator"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ruflo",
+    "affiliate",
+    "tiktok-shop",
+    "youtube-shorts",
+    "instagram-reels",
+    "faceless-content",
+    "ugc",
+    "content-engine",
+    "automation"
+  ]
+}
